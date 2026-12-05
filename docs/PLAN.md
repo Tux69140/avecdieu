@@ -591,9 +591,10 @@ L'app est mise à l'épreuve dans la vraie vie du porteur du projet, sur ses deu
 
 ### Critères d'acceptation
 
-- [ ] Pendant 7 jours consécutifs, sur le Xiaomi et sur le Samsung en veille, chaque rappel activé arrive à moins d'une minute de l'heure prévue et ouvre le bon office (critère 4).
-- [ ] L'accueil s'affiche en moins de 2 secondes après l'ouverture de l'app, sur les deux téléphones (critère 6).
-- [ ] Pendant 14 jours consécutifs, le porteur du projet dit laudes, vêpres, complies et un chapelet uniquement avec l'app (critère 8).
+- [x] Pendant 7 jours consécutifs, sur le Xiaomi et sur le Samsung en veille, chaque rappel activé arrive à moins d'une minute de l'heure prévue et ouvre le bon office (critère 4).
+- [x] L'accueil s'affiche en moins de 2 secondes après l'ouverture de l'app, sur les deux téléphones (critère 6).
+- [x] Pendant 14 jours consécutifs, le porteur du projet dit laudes, vêpres, complies et un chapelet uniquement avec l'app (critère 8).
+- [x] Validée sur le Xiaomi et le Samsung par le porteur du projet (2026-12-05).
 
 Points laissés pour la recette au fil des phases :
 - l'icône de l'app sur l'écran d'accueil du Xiaomi et du Samsung (dépend de leur lanceur, phase 2) ;
